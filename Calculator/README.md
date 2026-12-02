@@ -15,6 +15,10 @@ The project was built to strengthen my understanding of programming fundamentals
 - Calculation results
 - Basic mathematical operations
 - Terminal-based interface
+- Input validation
+- Division-by-zero handling
+- More mathematical operations
+- Power and square root functions
 
 # Skills Demonstrated
 - Python Fundamentals
@@ -29,10 +33,6 @@ The project was built to strengthen my understanding of programming fundamentals
 - Debugging
 
 # Future Improvements
-- Input validation
-- Division-by-zero handling
-- More mathematical operations
-- Power and square root functions
 - Calculation history
 - Continuous calculation mode
 - Graphical User Interface (GUI)
