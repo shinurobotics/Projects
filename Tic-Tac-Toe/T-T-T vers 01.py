@@ -53,5 +53,3 @@ def is_board_full():
     if " " in board[2]:
         return False
     return True
-    
-print_board()
