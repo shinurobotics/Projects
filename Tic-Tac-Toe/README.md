@@ -18,6 +18,8 @@ This project was built to strengthen my understanding of programming fundamental
 - Game Over screen
 - Winner announcement
 - Terminal-based interface
+- Input validation
+- Replay option
 
 # Skills Demonstrated
 - Python Fundamentals
@@ -32,8 +34,6 @@ This project was built to strengthen my understanding of programming fundamental
 - Debugging
 
 # Future Improvements
-- Input validation
-- Replay option
 - Score tracking system
 - Single-player AI opponent
 - Difficulty levels
