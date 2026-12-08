@@ -22,6 +22,8 @@ fundamentals, data management, user input handling, functions, file handling, an
 - Delete expense records
 - Search expenses by category
 - Monthly expense summaries
+- Category-based spending analysis
+- Budget tracking system
 
 # Skills Demonstrated
 - Python Fundamentals
@@ -39,8 +41,6 @@ fundamentals, data management, user input handling, functions, file handling, an
 - Debugging
 
 # Future Improvements
-- Category-based spending analysis
-- Budget tracking system
 - Data visualisation
 - Graphical User Interface (GUI)
 - Export expenses to CSV or Excel
