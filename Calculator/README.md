@@ -19,6 +19,8 @@ The project was built to strengthen my understanding of programming fundamentals
 - Division-by-zero handling
 - More mathematical operations
 - Power and square root functions
+- Calculation history
+- Continuous calculation mode
 
 # Skills Demonstrated
 - Python Fundamentals
@@ -33,8 +35,6 @@ The project was built to strengthen my understanding of programming fundamentals
 - Debugging
 
 # Future Improvements
-- Calculation history
-- Continuous calculation mode
 - Graphical User Interface (GUI)
 - Scientific calculator features
 
